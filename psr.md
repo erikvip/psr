@@ -23,7 +23,3 @@ I would like to request ankle monitoring, so that I can continue to care for the
 === Post release
 
 Once my court obligations have been completed, my plan is to leave California. There are not enough opportunities for work in Trinity County. Also my elderly mother's health has been declining since she turned 70, and I would like to move back to Utah so I can assist her. As such I would request an unsupervised probation, so that I can leave the state in 2027. 
-
-
-
-
